@@ -1,6 +1,6 @@
 # Fictura for Flutter
 
-`fictura_flutter` brings Fictura to Flutter apps: events, screens, users, server-driven paywalls and placements, A/B tests, purchases and Dart error reporting. It sends everything through the Fictura [iOS](https://github.com/Apex-Byte-Technologies/fictura_ios) and [Android](https://github.com/Apex-Byte-Technologies/fictura_android) SDKs. A Flutter app and a native app therefore share the same queue, paywalls, experiments and dashboard.
+`fictura_flutter` brings Fictura to Flutter apps: events, screens, users, server-driven paywalls and placements, A/B tests, purchases and Dart error reporting. It sends everything through the Fictura [iOS](https://github.com/fictura/fictura_ios) and [Android](https://github.com/fictura/fictura_android) SDKs. A Flutter app and a native app therefore share the same queue, paywalls, experiments and dashboard.
 
 - Flutter 3.44 or later, iOS 15 or later, Android API 24 or later.
 - On iOS it installs only through Swift Package Manager. Flutter turns that on by default from 3.44. If your project turned it off, turn it back on with `flutter config --enable-swift-package-manager`.
